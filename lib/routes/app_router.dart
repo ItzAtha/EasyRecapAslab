@@ -8,9 +8,11 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 class AppRouter {
+  static final RouteObserver<ModalRoute<void>> routeObserver = RouteObserver<ModalRoute<void>>();
   static final GlobalKey<NavigatorState> _navigatorKey = GlobalKey<NavigatorState>();
 
   static final GoRouter router = GoRouter(
+    observers: [routeObserver],
     navigatorKey: _navigatorKey,
     initialLocation: AppRoutes.homeRoute.path,
     debugLogDiagnostics: true,
