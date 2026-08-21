@@ -7,10 +7,12 @@ class DarkMode {
   static ThemeData initialize() {
     return ThemeData(
       useMaterial3: true,
+      brightness: Brightness.dark,
       canvasColor: AppColors.bgDark,
       scaffoldBackgroundColor: AppColors.bgDark,
       dividerColor: Colors.transparent,
       appBarTheme: const AppBarTheme(
+        backgroundColor: AppColors.primary,
         systemOverlayStyle: SystemUiOverlayStyle.light,
       ),
       iconTheme: const IconThemeData(color: AppColors.iconDark),
@@ -102,6 +104,7 @@ class DarkMode {
       ),
       searchBarTheme: SearchBarThemeData(
         elevation: const WidgetStatePropertyAll(8.0),
+        constraints: const BoxConstraints(minHeight: 54.0),
         backgroundColor: const WidgetStatePropertyAll(AppColors.cardDark),
         hintStyle: WidgetStatePropertyAll(
           TextStyle(color: AppColors.textDark.withValues(alpha: 0.8)),
@@ -118,6 +121,7 @@ class DarkMode {
           shape: WidgetStatePropertyAll(
             RoundedRectangleBorder(borderRadius: BorderRadius.all(Radius.circular(10.0))),
           ),
+          iconColor: WidgetStatePropertyAll(Colors.black),
         ),
       ),
       chipTheme: ChipThemeData(

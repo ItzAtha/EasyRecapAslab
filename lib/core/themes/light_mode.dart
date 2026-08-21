@@ -7,10 +7,12 @@ class LightMode {
   static ThemeData initialize() {
     return ThemeData(
       useMaterial3: true,
+      brightness: Brightness.light,
       canvasColor: AppColors.bgLight,
       scaffoldBackgroundColor: AppColors.bgLight,
       dividerColor: Colors.transparent,
       appBarTheme: const AppBarTheme(
+        backgroundColor: AppColors.primary,
         systemOverlayStyle: SystemUiOverlayStyle.dark,
       ),
       iconTheme: const IconThemeData(color: AppColors.iconLight),
@@ -101,7 +103,8 @@ class LightMode {
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.all(Radius.circular(15.0))),
       ),
       searchBarTheme: SearchBarThemeData(
-        elevation: const WidgetStatePropertyAll(8.0),
+        elevation: const WidgetStatePropertyAll(6.0),
+        constraints: const BoxConstraints(minHeight: 54.0),
         backgroundColor: const WidgetStatePropertyAll(AppColors.cardLight),
         hintStyle: WidgetStatePropertyAll(
           TextStyle(color: AppColors.textLight.withValues(alpha: 0.8)),
@@ -118,6 +121,7 @@ class LightMode {
           shape: WidgetStatePropertyAll(
             RoundedRectangleBorder(borderRadius: BorderRadius.all(Radius.circular(10.0))),
           ),
+          iconColor: WidgetStatePropertyAll(Colors.black),
         ),
       ),
       chipTheme: ChipThemeData(
