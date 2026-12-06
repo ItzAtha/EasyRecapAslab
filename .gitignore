@@ -16,6 +16,8 @@ migrate_working_dir/
 *.g.dart
 *.freezed.dart
 
+firestore.indexes.json
+
 # Local environment
 .env
 
